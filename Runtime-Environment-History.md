@@ -4,3 +4,4 @@ During early development we quickly changed the runtime environment to implement
 
 At this time we added `Cappuccino`, this was the library that handled the runtime by itself. After several months of working with the `Tiny C Compiler` and `Cappuccino`, it started to come together and we started testing performance. At the time of writing, on Windows its around `200,000` `print` blocks per second (not sure on `Arch Linux` yet). This `200,000` number can only go up as we have not "nit picked" though `Cappuccino` to make it run as fast as possible.
 
+![](https://kikoho.ddns.net/ub-chart.png)
