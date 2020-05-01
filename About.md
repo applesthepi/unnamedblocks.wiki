@@ -5,4 +5,11 @@ Unnamed Blocks has just recently started development and will continue to develo
 ### Is Unnamed Blocks Slow?
 Not at all. At the time of writing, it's about 200,000 "print" blocks per second. That's about 50x faster than Python!
 ### Who is Working on Unnamed Blocks?
-applesthepi and The_Em
+applesthepi and The-Emperor10
+### Can Other People Work On It?
+Unnamed Blocks is open source and will primarily be being developed by applesthepi and The-Emperor10. If there is a minor bug that someone else wants to fix, you are welcome!
+### Is it Difficult to mod Unnamed Blocks?
+Nope. The biggest focus on Unnamed Blocks has been performance and mod versatility while keeping modding simple for most users.
+### Where do I learn to mod Unnamed Blocks?
+If modding tutorials are out, they would take place [here on youtube](https://www.youtube.com/channel/UCR1vJhnASAQtyZbESNa5v4Q)
+### Test
