@@ -3,7 +3,7 @@ Unnamed Blocks is my take on a block based programming language. MIT, Berkeley, 
 ### Is Unnamed Blocks Done?
 Unnamed Blocks has just recently started development and will continue to develop and change for years to come. This goes for RHR, Espresso, Cappuccino, UB, and all vanilla mods. Please be patient as this gets developed into a full release!
 ### Is Unnamed Blocks Slow?
-Not at all. At the time of writing, it's about 1-2 million "print" blocks per second on Arch Linux. That's about 50x faster than Python!
+Not at all. At the time of writing, it's about 1-2 million "print" blocks per second on Arch Linux. That's close to 400x faster than Python!
 ### Who Is Working on Unnamed Blocks?
 applesthepi and The-Emperor10
 ### Can Other People Work on It?
