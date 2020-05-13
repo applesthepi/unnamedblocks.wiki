@@ -5,7 +5,7 @@ Unnamed Blocks has just recently started development and will continue to develo
 ### Is Unnamed Blocks Slow?
 Not at all. At the time of writing, it's about 1-2 million "print" blocks per second on Arch Linux. That's close to 400x faster than Python!
 ### Who Is Working on Unnamed Blocks?
-applesthepi and The-Emperor10
+applesthepi and The-Emperor10 (Emp)
 ### Can Other People Work on It?
 Unnamed Blocks is open source and will primarily be being developed by applesthepi and The-Emperor10. If there is a minor bug that someone else wants to fix, you are welcome!
 ### Is It Difficult to Mod Unnamed Blocks?
