@@ -1,1 +1,1 @@
-Welcome to the unnamedblocks wiki!
+Welcome to the Unnamed Blocks wiki!
