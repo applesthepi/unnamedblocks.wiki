@@ -12,3 +12,5 @@ Unnamed Blocks is open source and will primarily be being developed by applesthe
 Nope. The biggest focus on Unnamed Blocks has been performance and mod versatility while keeping modding simple for most users.
 ### Where Do I Learn to Mod Unnamed Blocks?
 If modding tutorials are out, they would take place [here on youtube](https://www.youtube.com/channel/UCR1vJhnASAQtyZbESNa5v4Q)
+### What Operating Systems will Unnamed Blocks support?
+At the time of writing: Arch Linux and Windows. We will eventually support Mac and other unix systems.
