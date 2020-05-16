@@ -1,7 +1,7 @@
 ### A Bad Scratch Clone.
 Nope! its soooo much faster and the blocks run almost native speeds. At the time of writing, Arch Linux can execute 1-2 million blocks per second. Unnamed Blocks can also be modded very easily. Along with being easy, mods are very versatile and can do a lot. One of the pushes were trying to make is Unnamed Blocks will be better than Scratch in EVERY way.
 ### Is Unnamed Blocks Done?
-Unnamed Blocks has just recently started development and will continue to develop and change for years to come. This goes for RHR, Espresso, Cappuccino, UB, and all vanilla mods. Please be patient as this gets developed into a full release!
+Unnamed Blocks is still in the early stages of development and things will continue to change as it gets developed for years to come. This goes for RHR, Espresso, Cappuccino, UB, and all vanilla mods. Please be patient as this gets developed!
 ### Is Unnamed Blocks Slow?
 Not at all. At the time of writing, it's about 1-2 million "print" blocks per second on Arch Linux. That's close to 400x faster than Python!
 ### Who Is Working on Unnamed Blocks?
