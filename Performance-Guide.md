@@ -1,2 +1,2 @@
-### Functions
-[0.0.0] functions are not a quick pointer change. Due to how the `ModBlockPass` works, it can actually takes more time than you think. You might not notice the delay in regular use, but if your calling a function several hundreds times a second, you might notice it. The main reason functions have to allocate a bunch during a call is for further runtime performance. This abstracts variable indexing to make it faster. We might fix this minor penalty in a future update.
+### Functions [0.0.0]
+functions are not a quick pointer change. Due to how the `ModBlockPass` works, it can actually takes more time than you think. You might not notice the delay in regular use, but if your calling a function several hundreds times a second, you might notice it. The main reason functions have to allocate a bunch during a call is for further runtime performance. This abstracts variable indexing to make it faster. We might fix this minor penalty in a future update.
